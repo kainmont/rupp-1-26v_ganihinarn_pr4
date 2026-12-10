@@ -4,4 +4,4 @@ def test_example():
     assert 1 + 1 == 2
 
 def test_string():
-    assert "git".upper() == "Git"
+    assert "git".upper() == "GIT"
